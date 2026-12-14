@@ -1361,7 +1361,7 @@ mod tests {
     /// `--windows-filenames` would have applied has to be applied here instead.
     #[test]
     fn a_title_becomes_a_filename_windows_will_take() {
-        assert_eq!(file_stem_for("20th Majlis - 26th Sitting"), "20th Majlis - 26th Sitting");
+        assert_eq!(file_stem_for("20th Session - 26th Sitting"), "20th Session - 26th Sitting");
         // The characters Windows refuses, including the colon every one of these
         // broadcast titles carries a timestamp in.
         assert_eq!(file_stem_for("Sitting 2026-08-18 10:08"), "Sitting 2026-08-18 10_08");
